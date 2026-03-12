@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SITE BONITO PRO PROF DR LUCIANO MOURA 🐬🌈</title>
+    <style>
+        body {
+            font-family: "Comic Sans MS", "Comic Sans", cursive;
+            margin: 0;
+            padding: 0;
+            background-image: url('golfinho (1).jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Moldura Arco-Íris */
+        .rainbow-border {
+            padding: 12px;
+            background: linear-gradient(45deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff);
+            border-radius: 40px;
+            max-width: 900px;
+            width: 95%;
+            margin: 50px 10px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+        }
+
+        .main-content {
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px;
+            color: #2c3e50;
+        }
+
+        h1 {
+            text-align: center;
+            color: #e91e63;
+            font-size: 2.8em;
+            text-shadow: 2px 2px #fff;
+            margin-top: 0;
+        }
+
+        h2 {
+            background: #f1f9ff;
+            color: #2980b9;
+            padding: 10px 20px;
+            border-radius: 15px;
+            border-left: 10px solid #5dade2;
+            margin-top: 40px;
+        }
+
+        h3 {
+            color: #d35400;
+            border-bottom: 2px dashed #f39c12;
+            margin-top: 25px;
+            font-size: 1.5em;
+        }
+
+        .info-block {
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .label {
+            font-weight: bold;
+            color: #1f618d;
+            text-decoration: underline;
+        }
+
+        ul {
+            list-style-type: "⭐ ";
+            padding-left: 25px;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 1.1em;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        /* Efeito visual nas seções */
+        section:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="rainbow-border">
+        <div class="main-content">
+            <header>
+                <h1>Doenças do corpo humano</h1>
+                <p style="text-align: center;">golfinhos e arco-iris para enfeitar XD</p>
+            </header>
+
+            <main>
+                <section>
+                    <h2>🍽️ Sistema Digestório</h2>
+                    
+                    <h3>Refluxo Gastroesofágico</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> É o retorno involuntário e repetitivo do conteúdo do estômago para o esôfago.</p>
+                        <p><span class="label">Órgãos afetados:</span> Esôfago e estômago.</p>
+                        <p><span class="label">Sintomas:</span> Azia, queimação, dor no peito e tosse seca.</p>
+                        <p><span class="label">Causas:</span> Falha na válvula do esôfago, .</p>
+			<p><span class="label">Fatores de risco:</span> Obesidade e alimentacao inadequada.</p>
+                        <p><span class="label">Tratamento:</span> Dieta fracionada, evitar deitar após comer e remédios antiácidos.</p>
+                    </div>
+
+                    <h3>Gastrite</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Uma inflamação, infecção ou erosão do revestimento do estômago.</p>
+                        <p><span class="label">Órgãos afetados:</span> Estômago.</p>
+                        <p><span class="label">Sintomas:</span> Dor de estômago, náuseas, vômitos e perda de apetite, queimaçâo.</p>
+                        <p><span class="label">Causas:</span> Bactéria <i>H. pylori</i>, uso de remédios fortes, álcool ou estresse.</p>
+                        <p><span class="label">Tratamento:</span> Antibióticos, dieta leve e evitar irritantes (pimenta, álcool, café).</p>
+                    </div>
+
+                    <h3>Cálculo Biliar</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Depósitos endurecidos de fluido digestivo que se formam na vesícula (pedras).</p>
+                        <p><span class="label">Órgãos afetados:</span> Vesícula biliar e dutos biliares.</p>
+                        <p><span class="label">Sintomas:</span> Dor súbita e intensa no lado direito do abdômen e náuseas.</p>
+                        <p><span class="label">Causas:</span> Excesso de colesterol.</p>
+                        <p><span class="label">Tratamento:</span> Cirurgia para retirada da vesícula ou remédios para dissolver pedras pequenas.</p>
+			<p><span class="label">Fatores de risco:</span> Hipertensão, diabetes, obesidade, fumo, má alimentação.</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>🤧 Sistema Respiratório</h2>
+                    
+                    <h3>Asma</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Doença crônica que estreita e inflama as vias aereas, dificultando a passagem do ar.</p>
+                        <p><span class="label">Órgãos afetados:</span> Brônquios e pulmões.</p>
+                        <p><span class="label">Sintomas:</span> Falta de ar, chiado no peito e tosse.</p>
+                        <p><span class="label">Causas:</span> Genética e alergias, tabagismo.</p>
+                        <p><span class="label">Tratamento:</span> Uso de inaladores ("bombinhas") e evitar os gatilhos alérgicos.</p>
+                    </div>
+
+                    <h3>Rinite</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Inflamação das mucosas do nariz, geralmente causada por alergias.</p>
+                        <p><span class="label">Órgãos afetados:</span> Cavidade nasal.</p>
+                        <p><span class="label">Sintomas:</span> Espirros, coriza, nariz entupido e coceira no nariz e olhos.</p>
+                        <p><span class="label">Causas:</span> Contato com pólen, ácaros, fungos ou perfumes fortes.</p>
+                        <p><span class="label">Tratamento:</span> Lavagem nasal com soro, antialérgicos e vacinas de alergia.</p>
+			<p><span class="label">Curiosidade:</span> Não exite cura ou tratamento definitivo, portanto o ideal sempre é evitar os gatilhos alérgicos. </p>
+                    </div>
+
+                    <h3>Bronquite</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Inflamação dos brônquios, que são os tubos que levam o ar para dentro dos pulmões.</p>
+                        <p><span class="label">Órgãos afetados:</span> Brônquios/Pulmões.</p>
+                        <p><span class="label">Sintomas:</span> Tosse com muco (catarro), cansaço, falta de ar, chiado, febre.</p>
+                        <p><span class="label">Causas:</span> Vírus (bronquite aguda) ou fumo/poluição (bronquite crônica).</p>
+                        <p><span class="label">Tratamento:</span> Repouso, hidratação e medicamentos para abrir as vias aéreas.</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>💧 Sistema Urinário</h2>
+                    
+                    <h3>Cálculo Renal</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Massas sólidas feitas de cristais que se formam dentro dos rins (pedras nos rins).</p>
+                        <p><span class="label">Órgãos afetados:</span> Rins e ureteres.</p>
+                        <p><span class="label">Sintomas:</span> Dor fortíssima nas costas, sangue na urina e dor ao urinar.</p>
+                        <p><span class="label">Causas:</span> Beber pouca água, dieta com muito sal ou genética.</p>
+                        <p><span class="label">Tratamento:</span> Beber muita água, analgésicos ou cirurgia.</p>
+                    </div>
+
+                    <h3>Cistite</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Uma inflamação na bexiga, quase sempre causada por uma infecção bacteriana.</p>
+                        <p><span class="label">Órgãos afetados:</span> Bexiga, uretra e rins.</p>
+                        <p><span class="label">Sintomas:</span> Vontade constante de urinar, ardor muito forte no canal da urina, febre, pouca urina por micção.</p>
+                        <p><span class="label">Causas:</span> Entrada de bactérias (geralmente <i> Escherichia coli <i> )no sistema urinário.</p>
+                        <p><span class="label">Tratamento:</span> Antibióticos prescritos para cada tipo de bactéria.</p>
+                    </div>
+
+                    <h3>Insuficiência Renal</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Condição onde os rins perdem a capacidade de filtrar resíduos do sangue.</p>
+                        <p><span class="label">Órgãos afetados:</span> Rins.</p>
+                        <p><span class="label">Sintomas:</span> Inchaço no corpo, cansaço, aumento na frequencia de urinar.</p>
+                        <p><span class="label">Causas:</span> Diabetes e pressão alta não tratadas por muito tempo.</p>
+                        <p><span class="label">Tratamento:</span> Diálise (limpeza do sangue por máquina) ou transplante renal.</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>🩸 Sistema Endócrino</h2>
+                    
+                    <h3>Diabetes Mellitus</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Doença que causa aumento da glicose (açúcar) no sangue devido a problemas com a insulina.</p>
+                        <p><span class="label">Órgãos afetados:</span> Pâncreas (que produz insulina) e todo o sistema circulatório.</p>
+                        <p><span class="label">Sintomas:</span> Sede excessiva, muita vontade de urinar, fome, perda de peso, fraqueza e nauseas (tipo 1), furúnculos, alteracao visual, infecções (tipo 2).</p>
+                        <p><span class="label">Causas:</span> Deficiências imunologicas onde o corpo destroi as celulas que geram insulina (tipo 1) resistência ou deficiencia na insulina (tipo 2) .</p>
+                        <p><span class="label">Tratamento:</span> Exercícios, dieta equilibrada, remédios ou aplicações de insulina.</p>
+                    </div>
+
+                    <h3>Hipotireoidismo</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Condição em que a glândula tireoide não produz hormônios suficientes para o metabolismo.</p>
+                        <p><span class="label">Órgãos afetados:</span> Glândula tireoide.</p>
+                        <p><span class="label">Sintomas:</span> Cansaço, ganho de peso, pele seca e sencação de frio.</p>
+                        <p><span class="label">Causas:</span> Doença autoimune (Hashimoto) ou falta de iodo na alimentação.</p>
+                        <p><span class="label">Tratamento:</span> Reposição hormonal diária com comprimidos.</p>
+                    </div>
+
+                    <h3>Gigantismo</h3>
+                    <div class="info-block">
+                        <p><span class="label">O que é:</span> Crescimento excessivo e altura muito acima da média devido à produção exagerada de hormônios.</p>
+                        <p><span class="label">Órgãos afetados:</span> Glândula hipófise e esqueleto.</p>
+                        <p><span class="label">Sintomas:</span> Crescimento muito rápido, mãos e pés grandes, e dores nas articulações.</p>
+                        <p><span class="label">Causas:</span> Geralmente um tumor benigno na glândula hipófise que libera muito hormônio GH.</p>
+                        <p><span class="label">Tratamento:</span> Cirurgia para remover o tumor ou remédios para controlar o crescimento.</p>
+                    </div>
+                </section>
+            </main>
+
+            <footer>
+                <p>🌈 me da 10 prof por favor 🐬</p>
+                <p>&copy; Al. Cortes 5489, 2026</p>
+            </footer>
+        </div>
+    </div>
+
+</body>
+</html>
